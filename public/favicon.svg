@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <rect width="100" height="100" rx="20" fill="#0d0d0d"/>
+  <!-- Elegant Gold Crown / Key Crest -->
+  <path d="M50 25 L65 40 L58 45 L50 35 L42 45 L35 40 Z" fill="#b99470"/>
+  <circle cx="50" cy="20" r="3" fill="#b99470"/>
+  <circle cx="35" cy="36" r="2" fill="#b99470"/>
+  <circle cx="65" cy="36" r="2" fill="#b99470"/>
+  <!-- Shield outline -->
+  <path d="M30 45 C30 65, 50 75, 50 75 C50 75, 70 65, 70 45" fill="none" stroke="#b99470" stroke-width="3" stroke-linecap="round"/>
+  <!-- Letter Z -->
+  <text x="50" y="62" font-family="'Playfair Display', Georgia, serif" font-size="20" font-weight="bold" fill="#b99470" text-anchor="middle">Z</text>
+</svg>
